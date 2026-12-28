@@ -1,4 +1,4 @@
-<a href="https://personal-portfolio-seven-gamma-23.vercel.app"><img src="assets/hero.svg" width="100%" alt="Kunsang Dorjay. I build AI products and ship them. Dawn light on Kangchenjunga."></a>
+<a href="https://personal-portfolio-seven-gamma-23.vercel.app"><img src="assets/cover.jpg" width="100%" alt="Terminal prompt reading: git push --force main"></a>
 
 <p>
   <a href="https://personal-portfolio-seven-gamma-23.vercel.app"><img src="assets/badges/portfolio.svg" height="38" alt="Portfolio"></a>
@@ -15,7 +15,7 @@ I'm a founder, designer and developer working from Darjeeling and Sikkim. I take
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://www.teoor.tech"><img src="assets/teoor.webp" width="100%" alt="Teoor home page"></a>
+<a href="https://www.teoor.tech"><img src="assets/teoor-logo.webp" width="100%" alt="Teoor logo"></a>
 <h3>Teoor</h3>
 <p><strong>GST reconciliation for CA firms</strong></p>
 <p>Matches purchase registers with GSTR-2B, shows why an invoice doesn't match, and drafts the supplier follow-up. Running free 30-day pilots with CA firms.</p>
@@ -24,7 +24,7 @@ I'm a founder, designer and developer working from Darjeeling and Sikkim. I take
 </p>
 </td>
 <td width="50%" valign="top">
-<a href="https://nagi-ai-mvp.vercel.app"><img src="assets/nagi.webp" width="100%" alt="Nagi search screen"></a>
+<a href="https://nagi-ai-mvp.vercel.app"><img src="assets/nagi-logo.webp" width="100%" alt="Nagi logo"></a>
 <h3>Nagi</h3>
 <p><strong>AI research workspace</strong></p>
 <p>Finds the papers that matter, maps how they connect, spots gaps and helps draft the literature review. Open source, and piloting at SMIT.</p>
@@ -36,7 +36,7 @@ I'm a founder, designer and developer working from Darjeeling and Sikkim. I take
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://demo-kioski.vercel.app"><img src="assets/medi-os.webp" width="100%" alt="MEDI-OS patient intake screen"></a>
+<a href="https://demo-kioski.vercel.app"><img src="assets/medi-os-logo.svg" width="100%" alt="MEDI-OS logo"></a>
 <h3>MEDI-OS</h3>
 <p><strong>Patient intake kiosk for Indian hospitals</strong></p>
 <p>Patients answer a few calm questions by speaking or tapping before they see the doctor. A working prototype, built with a team.</p>
@@ -46,7 +46,7 @@ I'm a founder, designer and developer working from Darjeeling and Sikkim. I take
 </p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/kunsangg/sign-language-translator"><img src="assets/sign-language.svg" width="100%" alt="Hand landmarks tracked by the sign language translator"></a>
+<a href="https://github.com/kunsangg/sign-language-translator"><img src="assets/sign-language-logo.svg" width="100%" alt="Sign Language Translator logo"></a>
 <h3>Sign Language Translator</h3>
 <p><strong>Webcam to live subtitles</strong></p>
 <p>Recognises 12 American Sign Language words in about a third of a second, using MediaPipe tracking and an LSTM network.</p>
